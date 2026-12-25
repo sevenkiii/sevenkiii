@@ -11,14 +11,7 @@ Former OIer, passionate about computer science. I love exploring things I enjoy,
 Currently I'm trying to explore more about these:
 
 - **Machine Learning**
-- **Large Language Model Applications**
-- **Software Engineering**
-
-More things that I'm interested in (but not currently diving into):
-
-- **Computer Systems**
 - **Audio Processing**
-- **Distributed Systems**
 
 ### My Projects
 
